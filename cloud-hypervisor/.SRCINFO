@@ -1,6 +1,6 @@
 pkgbase = cloud-hypervisor
 	pkgdesc = A Virtual Machine Monitor for modern Cloud workloads
-	pkgver = 54.0
+	pkgver = 55.0
 	pkgrel = 1
 	url = https://github.com/cloud-hypervisor/cloud-hypervisor
 	arch = x86_64
@@ -12,8 +12,8 @@ pkgbase = cloud-hypervisor
 	optdepends = virtiofsd: rust implementation of virtiofsd
 	options = !lto
 	options = !debug
-	source = https://github.com/cloud-hypervisor/cloud-hypervisor/archive/v54.0/cloud-hypervisor-54.0.tar.gz
-	sha512sums = d13b26b9b076bf4060a186d33205262bf462cfd1c49b00e0b8f4b1a6c33d09cab54070e397b71aa704dd27e2efa63d0e5c88aa0f58c6d4e06394b6afaf428e88
-	b2sums = 977c6686dad1909fc52b342b30bcabe8d7d015f09a298ed4b008cde5cb7b18c62cedc00be7497aa74f52e62dd0142c16a5d0479913c10986fb99568fabd5afab
+	source = https://github.com/cloud-hypervisor/cloud-hypervisor/archive/v55.0/cloud-hypervisor-55.0.tar.gz
+	sha512sums = 0d958143318b6423aa7b7f0be8acf8196cdb2259c8039044484f8047dd9b8e7fa5904f5bfa117ab763b6edc3cc20b191ff067de3bbe84bbe9b606836515cebd0
+	b2sums = 00307d6bc0ae9667f32bca03deb1c748e6b2cf6e13622edc9831d451eedce8609c5c4399815c09ae6515267806a5dcde7aa57c23f6c8399e5ae8af44ac601b5a
 
 pkgname = cloud-hypervisor
