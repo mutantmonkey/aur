@@ -2,7 +2,7 @@
 # Contributor: Trevor Mosey <trevor dot mosey at gmail dot com>
 
 pkgname=flyctl
-pkgver=0.5.21
+pkgver=0.5.23
 pkgrel=1
 pkgdesc="Command line tools for fly.io services"
 arch=("x86_64")
@@ -10,7 +10,7 @@ url="https://github.com/superfly/flyctl"
 license=("Apache-2.0")
 makedepends=('git' 'go')
 source=("${pkgname}-${pkgver}::git+https://github.com/superfly/flyctl.git#tag=v${pkgver}")
-b2sums=('fd56f93d6099a94b596d0beb822ef0cedf6adf68926b1b57e489aee52b7934399b301f4108b5c5a1225992a8f1dd2890fcc4949c87fcbbd31cdaa2917c50f684')
+b2sums=('0ee810690827f67c13752ab2a5402a67afcbb15af65735441f2981668a628e72b3eec0d1355fd0f65622e00001270fe5e90581bc86e89418a7f985e0501981c5')
 
 build() {
   BUILD_DATE="$(date --utc --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y-%m-%dT%H:%M:%SZ)"
