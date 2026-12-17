@@ -1,13 +1,13 @@
 pkgbase = flyctl
 	pkgdesc = Command line tools for fly.io services
-	pkgver = 0.5.35
+	pkgver = 0.5.36
 	pkgrel = 1
 	url = https://github.com/superfly/flyctl
 	arch = x86_64
 	license = Apache-2.0
 	makedepends = git
 	makedepends = go
-	source = flyctl-0.5.35::git+https://github.com/superfly/flyctl.git#tag=v0.5.35
-	b2sums = 76e853923bea49ced68f7505882443f362f3bcd583804ab457b2c3d7f714bb387fd2c65a6e7888d19e486618e87e012db087f10ac87a490b739b9de2cabb2fac
+	source = flyctl-0.5.36::git+https://github.com/superfly/flyctl.git#tag=v0.5.36
+	b2sums = 6b80738755fac527b93f279e7215eb0cc9a3bfcc77df289befc9d2ecc5b7056adb067d19e43d7b468d4362b47602177d0be794a020800dd9361b3e09254d6551
 
 pkgname = flyctl
